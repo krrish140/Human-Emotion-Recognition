@@ -1,0 +1,34 @@
+[build-system]
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "human-emotion-recognition"
+version = "0.1.0"
+description = "Real-time facial emotion recognition using OpenCV and FER."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "numpy>=1.24.0",
+    "opencv-python>=4.8.0",
+    "Pillow>=10.0.0",
+    "tensorflow>=2.15.0",
+    "mtcnn>=0.1.1",
+    "fer>=22.4.0",
+]
+
+[project.scripts]
+emotion-detector = "src.cli:main"
+emotion-detector-gui = "src.ui:main"
+emotion-detector-webcam = "src.webcam_demo:run"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
+exclude = ["tests*"]
+
+[project.urls]
+homepage = "https://example.com"
+repository = "https://example.com/repo"
