@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Human Emotion Recognition System
 
 A facial emotion recognition demo using OpenCV, TensorFlow, and the `fer` library.
